@@ -39,6 +39,12 @@ class MySqlHelper:
             except mysql.connector.Error as err:
                 if err.errno == errorcode.ER_ACCESS_DENIED_ERROR:
                     print("Invalid user name or password, please try again")
+                    try_again = input("Would you like to try again?")
+                    if try_again == "yes":
+                        self.user = input("please enter your username: ")
+                        self.password = input("please enter your password: ")
+                    else:
+                        exit(1)
                 elif err.errno == errorcode.ER_BAD_DB_ERROR:
                     print("Database does not exist")
                     create_db = input("Would you like to create a database?")
