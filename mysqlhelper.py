@@ -67,6 +67,10 @@ class MySqlHelper:
                 else:
                     print(err)
 
+    def CREATE_TABLE(self,sql):
+        self.cursor.execute(sql)
+        self.db.commit()
+
     def SELECT(self, sql):
         self.cursor.execute(sql)
         result = self.cursor.fetchall()
