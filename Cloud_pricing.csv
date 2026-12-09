@@ -1,0 +1,5 @@
+"ID";"Provider";"Service";"Product";"Region";"Price_tier";"Price";"Unit";"Crawl_time"
+1;"Alibaba Cloud";"Object Storage";"Object Storage Service(OSS)";"US(Virginia)";"Standard storage (LRS), >5GB";0.016;"USD/GB/Month";"2026-12-08 15:00:54"
+2;"Azure";"Object Storage";"Azure Blob Storage";"East US";"HOT, First 50 TB/month";0.0208;"USD/GB/Month";"2026-12-08 15:13:24"
+3;"Alibaba Cloud";"Data Transfer";"Cloud Data Transfer(CDT)";"US(Virginia)";"0 to 10 TB";0.074;"USD/GB";"2026-12-08 15:28:09"
+4;"Azure";"Data Transfer";"Bandwidth";"North America, Europe";"Next 10 TB/Month";0.087;"USD/GB";"2026-12-08 15:37:37"
